@@ -1,0 +1,4 @@
+doctor_id,doctor_name,specialization,email
+D001,Dr. Asha Menon,General Medicine,asha.demo@example.com
+D002,Dr. Vikram Rao,Pathology,vikram.demo@example.com
+D003,Dr. Neha Kapoor,Endocrinology,neha.demo@example.com
